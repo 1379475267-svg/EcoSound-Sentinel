@@ -1,0 +1,80 @@
+[
+  {
+    "file": "ChatInput.Cc_cBlnM.js",
+    "labels": {
+      "Close": 1
+    }
+  },
+  {
+    "file": "DataFrame.Dqn1eUs1.js",
+    "labels": {
+      "Show/hide columns": 1,
+      "Download as CSV": 1,
+      "Search": 2,
+      "Copy column name": 2,
+      "Pin column": 1,
+      "Unpin column": 1,
+      "Hide column": 1,
+      "Delete row(s)": 1,
+      "Add row": 1,
+      "Sort ascending": 1,
+      "Sort descending": 1,
+      "Select...": 1
+    }
+  },
+  {
+    "file": "DeckGlJsonChart.CTNT18ux.js",
+    "labels": {
+      "Cancel": 1
+    }
+  },
+  {
+    "file": "FileUploader.tT_CsfpY.js",
+    "labels": {
+      "Upload": 1,
+      "Upload directories": 1,
+      "Drag and drop a file here": 1,
+      "Drag and drop files here": 1,
+      "Drag and drop directories here": 1,
+      "Add files": 1,
+      "file size limit": 1
+    }
+  },
+  {
+    "file": "index.dkY5s53S.js",
+    "labels": {
+      "Browse files": 1,
+      "Retry Upload": 1,
+      "Search": 1,
+      "Fullscreen": 2,
+      "Close fullscreen": 1,
+      "No results found": 1,
+      "Select...": 1,
+      "Clear all": 1,
+      "Close": 7,
+      "Cancel": 3,
+      "Prev": 1,
+      "Next": 1
+    }
+  },
+  {
+    "file": "PlotlyChart.DE72Bh5O.js",
+    "labels": {
+      "Fullscreen": 1,
+      "Close fullscreen": 1,
+      "Cancel": 1
+    }
+  },
+  {
+    "file": "toConsumableArray.PDHxPGsP.js",
+    "labels": {
+      "Close": 1
+    }
+  },
+  {
+    "file": "utils.YPConuOW.js",
+    "labels": {
+      "Cancel": 1
+    }
+  }
+]

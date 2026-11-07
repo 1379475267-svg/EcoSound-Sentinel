@@ -1,0 +1,7 @@
+{
+  "applicationDirectory": "app",
+  "pythonPath": "runtime/python/python.exe",
+  "birdboxDirectory": "engines/BirdBox",
+  "birdnetExecutable": "engines/BirdNET-Analyzer/BirdNET-Analyzer.exe",
+  "port": 8772
+}

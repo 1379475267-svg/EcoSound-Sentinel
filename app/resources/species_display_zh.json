@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "purpose": "工作台显示用中文名；不改写 BirdNET 原始 common_name，也不作为分类学证据或训练标签。",
+  "name_status": "human_readable_translation",
+  "entries": {
+    "Brachyramphus marmoratus": {
+      "common_name_en": "Marbled Murrelet",
+      "common_name_zh": "斑海雀"
+    },
+    "Caprimulgus europaeus": {
+      "common_name_en": "Eurasian Nightjar",
+      "common_name_zh": "欧夜鹰"
+    },
+    "Catharus minimus": {
+      "common_name_en": "Gray-cheeked Thrush",
+      "common_name_zh": "灰颊鸫"
+    },
+    "Catharus ustulatus": {
+      "common_name_en": "Swainson's Thrush",
+      "common_name_zh": "斯温氏鸫"
+    },
+    "Charadrius dubius": {
+      "common_name_en": "Little Ringed Plover",
+      "common_name_zh": "金眶鸻"
+    },
+    "Corvus monedula": {
+      "common_name_en": "Eurasian Jackdaw",
+      "common_name_zh": "寒鸦"
+    },
+    "Curruca iberiae": {
+      "common_name_en": "Western Subalpine Warbler",
+      "common_name_zh": "西部亚高山莺"
+    },
+    "Curruca melanocephala": {
+      "common_name_en": "Sardinian Warbler",
+      "common_name_zh": "撒丁岛莺"
+    },
+    "Engine": {
+      "common_name_en": "Engine",
+      "common_name_zh": "发动机声（非鸟类）"
+    },
+    "Fulica atra": {
+      "common_name_en": "Eurasian Coot",
+      "common_name_zh": "白骨顶"
+    },
+    "Gallinula galeata": {
+      "common_name_en": "Common Gallinule",
+      "common_name_zh": "普通黑水鸡"
+    },
+    "Haematopus ostralegus": {
+      "common_name_en": "Eurasian Oystercatcher",
+      "common_name_zh": "蛎鹬"
+    },
+    "Hippolais polyglotta": {
+      "common_name_en": "Melodious Warbler",
+      "common_name_zh": "多声莺"
+    },
+    "Hydrocoloeus minutus": {
+      "common_name_en": "Little Gull",
+      "common_name_zh": "小鸥"
+    },
+    "Ixobrychus exilis": {
+      "common_name_en": "Least Bittern",
+      "common_name_zh": "小苇鹭"
+    },
+    "Megaceryle alcyon": {
+      "common_name_en": "Belted Kingfisher",
+      "common_name_zh": "带鱼狗"
+    },
+    "Megaceryle torquata": {
+      "common_name_en": "Ringed Kingfisher",
+      "common_name_zh": "环颈翠鸟"
+    },
+    "Megascops asio": {
+      "common_name_en": "Eastern Screech-Owl",
+      "common_name_zh": "东美角鸮"
+    },
+    "Myiarchus cephalotes": {
+      "common_name_en": "Pale-edged Flycatcher",
+      "common_name_zh": "淡边霸鹟"
+    },
+    "Myiarchus crinitus": {
+      "common_name_en": "Great Crested Flycatcher",
+      "common_name_zh": "大冠蝇霸鹟"
+    },
+    "Riparia riparia": {
+      "common_name_en": "Bank Swallow",
+      "common_name_zh": "崖沙燕"
+    },
+    "Turdus merula": {
+      "common_name_en": "Eurasian Blackbird",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Lophophanes cristatus": {
+      "common_name_en": "Crested Tit",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Oriolus oriolus": {
+      "common_name_en": "Eurasian Golden Oriole",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Columba palumbus": {
+      "common_name_en": "Common Wood-Pigeon",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Leptotila jamaicensis": {
+      "common_name_en": "Caribbean Dove",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Human vocal": {
+      "common_name_en": "Human vocal",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Siren": {
+      "common_name_en": "Siren",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Turdus philomelos": {
+      "common_name_en": "Song Thrush",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Turdus migratorius": {
+      "common_name_en": "American Robin",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Turdus torquatus": {
+      "common_name_en": "Ring Ouzel",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Lichmera indistincta": {
+      "common_name_en": "Brown Honeyeater",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Apalis thoracica": {
+      "common_name_en": "Bar-throated Apalis",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Passer domesticus": {
+      "common_name_en": "House Sparrow",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Piranga rubra": {
+      "common_name_en": "Summer Tanager",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Fringilla coelebs": {
+      "common_name_en": "Common Chaffinch",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Diglossa cyanea": {
+      "common_name_en": "Masked Flowerpiercer",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Campylorhynchus zonatus": {
+      "common_name_en": "Band-backed Wren",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Phoeniculus purpureus": {
+      "common_name_en": "Green Woodhoopoe",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Chlorophonia cyanea": {
+      "common_name_en": "Blue-naped Chlorophonia",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Pluvialis apricaria": {
+      "common_name_en": "European Golden-Plover",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Pyrrhula pyrrhula": {
+      "common_name_en": "Eurasian Bullfinch",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Euphonia mesochrysa": {
+      "common_name_en": "Bronze-green Euphonia",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Oriolus chinensis": {
+      "common_name_en": "Black-naped Oriole",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Hypsipetes amaurotis": {
+      "common_name_en": "Brown-eared Bulbul",
+      "common_name_zh": "未提供中文译名"
+    },
+    "Locustella lanceolata": {
+      "common_name_en": "Lanceolated Warbler",
+      "common_name_zh": "未提供中文译名"
+    }
+  }
+}

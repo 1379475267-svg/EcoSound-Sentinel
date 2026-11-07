@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+app/runs/
+app/.web-deps/
+runtime/
+engines/
+*.log
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.sqlite
+*.db
+.env
+*.zip
+prepare_portable_zip.py

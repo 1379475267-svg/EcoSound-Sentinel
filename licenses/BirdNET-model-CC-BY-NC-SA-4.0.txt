@@ -1,0 +1,4 @@
+BirdNET model license: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+Full license: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Attribution and source: https://zenodo.org/records/15050749
+See BirdNET-Analyzer-README.md for model attribution and use restrictions.

@@ -1,0 +1,374 @@
+[
+  {
+    "name": "altair",
+    "version": "6.3.0"
+  },
+  {
+    "name": "anyio",
+    "version": "4.15.1"
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0"
+  },
+  {
+    "name": "audioread",
+    "version": "3.1.0"
+  },
+  {
+    "name": "blinker",
+    "version": "1.9.0"
+  },
+  {
+    "name": "cachetools",
+    "version": "7.2.4"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.10.19"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.2"
+  },
+  {
+    "name": "click",
+    "version": "8.5.0"
+  },
+  {
+    "name": "cloudpickle",
+    "version": "3.1.2"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6"
+  },
+  {
+    "name": "contourpy",
+    "version": "1.4.0"
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1"
+  },
+  {
+    "name": "decorator",
+    "version": "5.3.1"
+  },
+  {
+    "name": "et_xmlfile",
+    "version": "2.0.0"
+  },
+  {
+    "name": "filelock",
+    "version": "3.32.3"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.67.0"
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.7.0"
+  },
+  {
+    "name": "gitdb",
+    "version": "4.0.12"
+  },
+  {
+    "name": "GitPython",
+    "version": "3.2.1"
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0"
+  },
+  {
+    "name": "httptools",
+    "version": "0.9.0"
+  },
+  {
+    "name": "idna",
+    "version": "3.20"
+  },
+  {
+    "name": "itsdangerous",
+    "version": "2.2.0"
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6"
+  },
+  {
+    "name": "joblib",
+    "version": "1.6.0"
+  },
+  {
+    "name": "jsonschema",
+    "version": "4.26.0"
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1"
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1"
+  },
+  {
+    "name": "lazy-loader",
+    "version": "0.6"
+  },
+  {
+    "name": "librosa",
+    "version": "0.11.0"
+  },
+  {
+    "name": "llvmlite",
+    "version": "0.50.0"
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.3"
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.10.9"
+  },
+  {
+    "name": "ml_dtypes",
+    "version": "0.6.0"
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0"
+  },
+  {
+    "name": "msgpack",
+    "version": "1.2.3"
+  },
+  {
+    "name": "narwhals",
+    "version": "2.27.1"
+  },
+  {
+    "name": "networkx",
+    "version": "3.6.1"
+  },
+  {
+    "name": "numba",
+    "version": "0.68.0"
+  },
+  {
+    "name": "numpy",
+    "version": "2.0.2"
+  },
+  {
+    "name": "nvidia-ml-py",
+    "version": "13.615.71"
+  },
+  {
+    "name": "onnx",
+    "version": "1.22.0"
+  },
+  {
+    "name": "onnxslim",
+    "version": "0.1.94"
+  },
+  {
+    "name": "opencv-python",
+    "version": "5.0.0.93"
+  },
+  {
+    "name": "openpyxl",
+    "version": "3.1.5"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3"
+  },
+  {
+    "name": "pandas",
+    "version": "2.3.3"
+  },
+  {
+    "name": "pillow",
+    "version": "12.2.0"
+  },
+  {
+    "name": "pip",
+    "version": "26.2.1"
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.13.5"
+  },
+  {
+    "name": "polars",
+    "version": "2.0.0"
+  },
+  {
+    "name": "polars-runtime-32",
+    "version": "2.0.0"
+  },
+  {
+    "name": "pooch",
+    "version": "1.9.0"
+  },
+  {
+    "name": "protobuf",
+    "version": "7.36.2"
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2"
+  },
+  {
+    "name": "pyarrow",
+    "version": "26.0.0"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.11"
+  },
+  {
+    "name": "pydeck",
+    "version": "0.9.3"
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3"
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0"
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.32"
+  },
+  {
+    "name": "pytz",
+    "version": "2026.5"
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3"
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0"
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2"
+  },
+  {
+    "name": "rpds-py",
+    "version": "2026.9.1"
+  },
+  {
+    "name": "scikit-learn",
+    "version": "1.9.1"
+  },
+  {
+    "name": "scipy",
+    "version": "1.15.2"
+  },
+  {
+    "name": "seaborn",
+    "version": "0.13.2"
+  },
+  {
+    "name": "setuptools",
+    "version": "78.1.0"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0"
+  },
+  {
+    "name": "smmap",
+    "version": "5.0.3"
+  },
+  {
+    "name": "soundfile",
+    "version": "0.13.1"
+  },
+  {
+    "name": "soxr",
+    "version": "1.1.0"
+  },
+  {
+    "name": "starlette",
+    "version": "1.9.0"
+  },
+  {
+    "name": "streamlit",
+    "version": "1.58.0"
+  },
+  {
+    "name": "sympy",
+    "version": "1.13.1"
+  },
+  {
+    "name": "tenacity",
+    "version": "9.2.1"
+  },
+  {
+    "name": "threadpoolctl",
+    "version": "3.7.0"
+  },
+  {
+    "name": "toml",
+    "version": "0.10.2"
+  },
+  {
+    "name": "torch",
+    "version": "2.5.1+cpu"
+  },
+  {
+    "name": "torchvision",
+    "version": "0.20.1+cpu"
+  },
+  {
+    "name": "tqdm",
+    "version": "4.67.3"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.5"
+  },
+  {
+    "name": "ultralytics",
+    "version": "8.4.84"
+  },
+  {
+    "name": "ultralytics-thop",
+    "version": "2.2.3"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0"
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.54.0"
+  },
+  {
+    "name": "watchdog",
+    "version": "6.0.0"
+  },
+  {
+    "name": "websockets",
+    "version": "17.3"
+  }
+]

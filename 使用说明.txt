@@ -1,0 +1,24 @@
+﻿声境哨兵 · Windows x64 离线便携版
+
+1. 将 ZIP 完整解压到可写的文件夹，请选择完整的英文路径，例如 D:\EcoSoundSentinel；支持空格。BirdNET 原运行库暂不兼容中文安装路径。
+2. 双击“声境哨兵.exe”，工作台会自动打开。无需安装 Python、BirdBox、BirdNET 或联网下载模型。
+3. 上传 MP3 / WAV / FLAC / OGG 后开始分析，最长 10 分钟、最大 200 MB。
+4. 在启动窗口点击“关闭程序”可停止本次服务；分析过程中会提示确认。
+
+适用 Windows 10/11 x64，CPU 推理，建议 8 GB 或以上内存。启动器使用 Windows .NET Framework 4.x。
+请保留整个解压目录，不要单独移动 EXE。程序数据写在 app/runs，初始不含个人录音、数据库或审核记录。
+播放器需要手动点击才发声。默认用 Edge 应用窗口打开，没有 Edge 则使用默认浏览器。
+端口为 127.0.0.1:8772，仅在本机提供服务。
+启动问题请查看 runtime.log / startup-error.txt。
+
+模型结果属于待复核候选；中文名称仅用于显示。此版本不代表识别准确率得到提升。
+
+第三方来源和许可
+BirdBox（含 Just-Bird 模型）：https://github.com/birdnet-team/BirdBox，AGPL-3.0；对应源码在 engines/BirdBox。
+BirdNET-Analyzer：https://github.com/birdnet-team/BirdNET-Analyzer，代码 MIT；模型 CC BY-NC-SA 4.0。
+BirdNET 模型包含非商业用途限制。转发时请保留署名、源码和许可证，不作为商业授权。
+集成模块源码在 app/，启动器源码在 sources/；原有第三方包的源码与许可保留在 runtime/python/Lib/site-packages。
+本次提供的集成及启动器源码按随附 AGPL-3.0 发布；第三方独立组件仍遵循各自许可。
+
+频谱查看：结果页默认打开‘频谱对照’，包含 BirdBox PCEN、BirdNET 模型内部双梅尔频谱和原始 STFT；可在标签页单独查看。切换同一时间窗时三类图按秒对齐。
+BirdNET 频谱从随包 V2.4 模型的中间特征重新计算，仅用于观察，不会改动模型预测或分析记录。
